@@ -77,7 +77,7 @@ The dashboard consolidates four major areas of business performance:
 
 A custom round selector enables users to explore performance across individual simulation rounds.
 
-<!-- Add dashboard screenshot here after uploading -->
+![MPJ Maple Corporation Tableau Dashboard](./tableau-dashboard.png)
 
 ## Analytical Methodology
 
